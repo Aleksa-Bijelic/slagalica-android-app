@@ -1,17 +1,84 @@
-Pokretanje projekta
+# Puzzle Game (Slagalica) - Android Application
 
-Neophodno:
+A collaborative Android project developed by a team of three. The application is a puzzle game inspired by RTS content, currently in active development.
+
+---
+
+## About the Project
+
+This is a native Android application built with **Android Studio** (Kotlin). The main focus is a **puzzle game** based on RTS material. 
+
+The app allows users to:
+- Register and log in with email verification
+- Play the puzzle game in single-player mode
+- View notifications
+- Track personal statistics and profile data
+
+---
+
+## Features
+
+- User registration with email confirmation
+- Login system (email/username + password)
+- Guest mode support
+- Puzzle game (single player)
+- Notifications section
+- User profile with statistics
+- Logout functionality
+
+---
+
+## Project Setup
+
+### Requirements
 - Android Studio
-- Android uredjaj (API level 30+, android 11+)
----------------------
-Potrebno je namestiti google-services.json fajl po uzoru na google-services.json.example
-Umesto "ENTER_VAULE-HERE" treba uneti validan api kljuc od firebase projekta.
----------------------
-Aplikacija:
-- Kada se otvori aplikacija, moze se raditi registracija, log in ili nastavak dalje kao gost.
-- Registracija salje konfirmacioni mejl preko kojeg se verifikuje nalog, pa se sa email/username i lozinkom prijavljuje na aplikaciju.
-- Na glavnom ekranu imaju sve igre da se pokrecu zasebno (prilagodjene jednom igracu za sad)
-- Klikom na notifikacije iz donjeg menija otvaraju se obavestenja
-- Klikom na profil iz donjeg menija otvara se stranica za profil, sa svim statistikama, podacima...
-- Dugme za odjavu nas vraca nazad na pocetak aplikacije
+- Android device or emulator (API level 30+, Android 11+)
 
+### Firebase Configuration
+1. Copy `google-services.json.example` to `google-services.json`
+2. Replace `"ENTER_VAULE-HERE"` with your valid Firebase project API key
+3. Place the file in the `app/` directory
+
+---
+
+## Application Flow
+
+- When the app launches, users can **Register**, **Log In**, or **Continue as Guest**.
+- Registration sends a confirmation email for account verification.
+- Main screen provides access to the puzzle game.
+- Bottom navigation includes:
+  - **Game** – Start the puzzle
+  - **Notifications** – View all notifications
+  - **Profile** – User info and statistics
+- Logout button returns the user to the authentication screen.
+
+---
+
+## Tech Stack
+
+- Kotlin
+- Android Jetpack (ViewModel, LiveData, Navigation, etc.)
+- Firebase Authentication + Firestore / Realtime Database
+- Material Design 3
+
+---
+
+## Team
+
+Developed in a team of three.
+
+---
+
+## Status
+
+**In Development** – Core features are being implemented.
+
+---
+
+### Notes
+- The game is currently single-player only.
+- More game modes and features will be added in future updates.
+
+---
+
+**Feel free to contribute or report issues!**
