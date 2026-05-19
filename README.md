@@ -6,13 +6,9 @@ A collaborative Android project developed by a team of three. The application is
 
 ## About the Project
 
-This is a native Android application built with **Android Studio** (Kotlin). The main focus is a **puzzle game** based on RTS material. 
+Native Android puzzle game built with Kotlin. The game supports both **single-player** and **local two-player mode** (on two separate phones).
 
-The app allows users to:
-- Register and log in with email verification
-- Play the puzzle game in single-player mode
-- View notifications
-- Track personal statistics and profile data
+Users can register, log in, play the puzzle game, view notifications, and track their statistics.
 
 ---
 
@@ -20,8 +16,9 @@ The app allows users to:
 
 - User registration with email confirmation
 - Login system (email/username + password)
-- Guest mode support
-- Puzzle game (single player)
+- Guest mode
+- Single-player puzzle game
+- Local two-player mode (on two phones)
 - Notifications section
 - User profile with statistics
 - Logout functionality
@@ -35,50 +32,52 @@ The app allows users to:
 - Android device or emulator (API level 30+, Android 11+)
 
 ### Firebase Configuration
-1. Copy `google-services.json.example` to `google-services.json`
-2. Replace `"ENTER_VAULE-HERE"` with your valid Firebase project API key
+1. Copy `google-services.json.example` → `google-services.json`
+2. Replace `"ENTER_VAULE-HERE"` with your valid Firebase API key
 3. Place the file in the `app/` directory
 
 ---
 
 ## Application Flow
 
-- When the app launches, users can **Register**, **Log In**, or **Continue as Guest**.
-- Registration sends a confirmation email for account verification.
-- Main screen provides access to the puzzle game.
-- Bottom navigation includes:
-  - **Game** – Start the puzzle
-  - **Notifications** – View all notifications
-  - **Profile** – User info and statistics
-- Logout button returns the user to the authentication screen.
+- On launch, users can **Register**, **Log In**, or **Continue as Guest**.
+- Registration sends a confirmation email.
+- Main screen provides access to the puzzle game (Single Player & Two Player).
+- Bottom navigation:
+  - Game
+  - Notifications
+  - Profile
+- Logout returns user to the authentication screen.
 
 ---
 
 ## Tech Stack
 
 - Kotlin
-- Android Jetpack (ViewModel, LiveData, Navigation, etc.)
-- Firebase Authentication + Firestore / Realtime Database
+- Android Jetpack (ViewModel, Navigation, etc.)
+- Firebase Authentication
 - Material Design 3
 
 ---
 
 ## Team
 
-Developed in a team of three.
+Developed by a team of three.
 
 ---
 
 ## Status
 
-**In Development** – Core features are being implemented.
+**In Development**
 
 ---
 
 ### Notes
-- The game is currently single-player only.
-- More game modes and features will be added in future updates.
+- Two-player mode works locally on two separate Android devices.
+- More features and improvements are planned.
 
 ---
 
-**Feel free to contribute or report issues!**
+**Ready to copy!** 
+
+Ako hoćeš još neke izmene (npr. da naglasimo two-player više, ili da dodamo nešto drugo) — samo kaži.
